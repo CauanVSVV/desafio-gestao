@@ -39,13 +39,25 @@ const Estoque = () => {
 
   const handleMovimentacao = () => {
     if (!produtoSelecionado || !quantidade || !descricao) {
-      toast.error("Preencha todos os campos!");
+      toast.error("Preencha todos os campos!", {
+        style: {
+          background: 'hsl(214, 95%, 45%)',
+          color: 'white',
+          border: 'none'
+        }
+      });
       return;
     }
 
     const qtd = parseInt(quantidade);
     if (qtd <= 0) {
-      toast.error("Quantidade deve ser maior que zero!");
+      toast.error("Quantidade deve ser maior que zero!", {
+        style: {
+          background: 'hsl(0, 84%, 60%)',
+          color: 'white',
+          border: 'none'
+        }
+      });
       return;
     }
 
@@ -55,7 +67,13 @@ const Estoque = () => {
     if (!produto) return;
 
     if (tipoMovimentacao === "saida" && produto.estoque < qtd) {
-      toast.error("Estoque insuficiente!");
+      toast.error("Estoque insuficiente!", {
+        style: {
+          background: 'hsl(0, 84%, 60%)',
+          color: 'white',
+          border: 'none'
+        }
+      });
       return;
     }
 
@@ -80,7 +98,13 @@ const Estoque = () => {
 
     setMovimentacoes([novaMovimentacao, ...movimentacoes]);
 
-    toast.success(`${tipoMovimentacao === "entrada" ? "Entrada" : "Saída"} registrada!`);
+    toast.success(`${tipoMovimentacao === "entrada" ? "Entrada" : "Saída"} registrada!`, {
+      style: {
+        background: 'hsl(142.1, 76.2%, 36.3%)',
+        color: 'white',
+        border: 'none'
+      }
+    });
 
     setQuantidade("");
     setDescricao("");

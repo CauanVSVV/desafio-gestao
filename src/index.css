@@ -7,6 +7,21 @@ All colors MUST be HSL.
 */
 
 @layer base {
+  .toast-success {
+    --background: 142.1 76.2% 36.3%;
+    --foreground: 0 0% 100%;
+  }
+
+  .toast-error {
+    --background: 0 84% 60%;
+    --foreground: 0 0% 100%;
+  }
+
+  .toast-info {
+    --background: 214 95% 45%;
+    --foreground: 0 0% 100%;
+  }
+
   :root {
     --background: 210 20% 98%;
     --foreground: 215 25% 15%;
@@ -68,6 +83,22 @@ All colors MUST be HSL.
     --input: 215 25% 20%;
     --ring: 214 90% 55%;
   }
+}
+
+/* Toast Styles */
+.toast-success {
+  background-color: hsl(142.1, 76.2%, 36.3%);
+  color: white;
+}
+
+.toast-error {
+  background-color: hsl(0, 84%, 60%);
+  color: white;
+}
+
+.toast-info {
+  background-color: hsl(214, 95%, 45%);
+  color: white;
 }
 
 @layer base {
