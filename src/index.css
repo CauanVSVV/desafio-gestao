@@ -37,15 +37,6 @@ All colors MUST be HSL.
     --ring: 214 95% 45%;
 
     --radius: 0.5rem;
-
-    --sidebar-background: 215 30% 97%;
-    --sidebar-foreground: 215 25% 25%;
-    --sidebar-primary: 214 95% 45%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 214 85% 92%;
-    --sidebar-accent-foreground: 214 95% 40%;
-    --sidebar-border: 214 30% 90%;
-    --sidebar-ring: 214 95% 45%;
   }
 
   .dark {
@@ -76,15 +67,6 @@ All colors MUST be HSL.
     --border: 215 25% 20%;
     --input: 215 25% 20%;
     --ring: 214 90% 55%;
-
-    --sidebar-background: 215 28% 10%;
-    --sidebar-foreground: 210 20% 85%;
-    --sidebar-primary: 214 90% 55%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 214 50% 18%;
-    --sidebar-accent-foreground: 214 90% 70%;
-    --sidebar-border: 215 25% 18%;
-    --sidebar-ring: 214 90% 55%;
   }
 }
 
