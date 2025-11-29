@@ -132,18 +132,6 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
   - [X] Criar classes utilitárias personalizadas
   - [X] Implementar breakpoints responsivos
 
-## 🧪 Testes
-
-- [ ] **Configurar ambiente de teste**
-  ```bash
-  pnpm add -D vitest @testing-library/react @testing-library/jest-dom @testing-library/user-event
-  ```
-
-- [ ] **Criar testes para componentes**
-  - Testes unitários para componentes críticos
-  - Testes de integração para fluxos principais
-  - Mocks para chamadas de API
-
 ## 🚀 Implantação
 
 - [X] **Configurar variáveis de ambiente**
@@ -161,15 +149,16 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
 
 ## 📝 Documentação
 
-- [ ] **Documentar componentes**
-  - Adicionar JSDoc para funções e componentes
-  - Criar exemplos de uso
+- [X] **Documentar componentes**
+  - [X] Adicionar JSDoc para funções e componentes
+  - [X] Criar exemplos de uso
+  - [X] Criar guia de documentação em `docs/COMPONENT_DOCS.md`
 
-- [ ] **README.md**
-  - Instruções de instalação
-  - Guia de desenvolvimento
-  - Scripts disponíveis
-  - Estrutura do projeto
+- [X] **README.md**
+  - [X] Instruções de instalação
+  - [X] Guia de desenvolvimento
+  - [X] Scripts disponíveis
+  - [X] Estrutura do projeto
 
 
 ## 📅 Próximos Passos
@@ -184,7 +173,6 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
 
 - Desenvolvimento: `pnpm dev`
 - Build: `pnpm build`
-- Testes: `pnpm test`
 - Lint: `pnpm lint`
 - Formatação: `pnpm format`
 
