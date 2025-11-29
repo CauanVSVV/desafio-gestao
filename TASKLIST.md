@@ -146,9 +146,9 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
 
 ## 🚀 Implantação
 
-- [ ] **Configurar variáveis de ambiente**
-  - Criar arquivos `.env` para diferentes ambientes
-  - Configurar variáveis de API e configurações
+- [X] **Configurar variáveis de ambiente**
+  - [X] Criar arquivos `.env` para diferentes ambientes
+  - [X] Configurar variáveis de API e configurações
 
 - [ ] **Scripts de build**
   - Configurar build de produção
