@@ -5,43 +5,43 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
 
 ## 🚀 Configuração Inicial
 
-- [ ] **Criar um novo projeto Vite**
+- [X] **Criar um novo projeto Vite**
   ```bash
   pnpm create vite@latest desafio-gestao -- --template react-ts
   cd desafio-gestao
   ```
 
-- [ ] **Instalar dependências básicas**
+- [X] **Instalar dependências básicas**
   ```bash
   pnpm add @tanstack/react-query react-router-dom date-fns class-variance-authority clsx tailwind-merge lucide-react
   ```
 
 ## 🎨 Configuração do Tailwind CSS
 
-- [ ] **Instalar o Tailwind CSS e suas dependências**
+- [X] **Instalar o Tailwind CSS e suas dependências**
   ```bash
   pnpm add -D tailwindcss postcss autoprefixer
   pnpm dlx tailwindcss init -p
   ```
 
-- [ ] **Configurar o `tailwind.config.ts`**
+- [X] **Configurar o `tailwind.config.ts`**
   - Criar o arquivo com as configurações de tema, cores e plugins
   - Configurar o dark mode
   - Adicionar fontes personalizadas (se necessário)
 
-- [ ] **Configurar o arquivo CSS global**
+- [X] **Configurar o arquivo CSS global**
   - Importar as diretivas do Tailwind no arquivo CSS principal
   - Definir variáveis de cores e estilos globais
 
 ## 🧩 shadcn/ui Setup
 
-- [] **Inicializar o shadcn**
+- [X] **Inicializar o shadcn**
   ```bash
   pnpm dlx shadcn@latest init
   ```
   - Configuração concluída com TypeScript e CSS Variables
 
-- [] **Componentes já adicionados**
+- [X] **Componentes já adicionados**
   ```bash
   # Componentes básicos
   pnpm dlx shadcn@latest add button
@@ -64,7 +64,7 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
   pnpm dlx shadcn@latest add alert-dialog
   pnpm dlx shadcn@latest add aspect-ratio
   pnpm dlx shadcn@latest add avatar
-  pnpm dlx shadcn@latest add badge
+  pnpm dlx shandcn@latest add badge
   pnpm dlx shadcn@latest add breadcrumb
   pnpm dlx shadcn@latest add calendar
   pnpm dlx shadcn@latest add card
@@ -95,33 +95,12 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
   pnpm dlx shadcn@latest add toggle-group
   ```
 
-- [ ] **Próximos passos**
-  - [ ] Criar páginas e componentes da aplicação
-  - [ ] Implementar autenticação
-  - [ ] Configurar roteamento
-  - [ ] Adicionar temas personalizados (se necessário)
-  - [ ] Configurar testes
-  pnpm dlx shadcn@latest add popover
-  pnpm dlx shadcn@latest add progress
-  pnpm dlx shadcn@latest add radio-group
-  pnpm dlx shadcn@latest add resizable
-  pnpm dlx shadcn@latest add scroll-area
-  pnpm dlx shadcn@latest add slider
-  pnpm dlx shadcn@latest add switch
-  pnpm dlx shadcn@latest add tabs
-  pnpm dlx shadcn@latest add textarea
-  pnpm dlx shadcn@latest add toast
-  pnpm dlx shadcn@latest add toggle
-  pnpm dlx shadcn@latest add toggle-group
-  pnpm dlx shadcn@latest add tooltip
-  ```
-
 ## 🛣️ Configuração de Rotas
 
-- [ ] **Configurar o React Router**
-  - Criar o componente `RouterProvider`
+- [X] **Configurar o React Router**
+  - Criar o componente `BrowserRouter`
   - Definir as rotas principais
-  - Configurar rotas protegidas (se necessário)
+  - Rotas protegidas não são necessárias
 
 - [ ] **Criar a estrutura de pastas**
   ```
@@ -141,34 +120,28 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
 
 ## 🔄 Gerenciamento de Estado
 
-- [ ] **Configurar o React Query**
+- [X] **Configurar o React Query**
   - Criar o `QueryClient`
   - Configurar o `QueryClientProvider`
   - Criar hooks personalizados para consultas e mutações
 
-- [ ] **Configurar API Client**
-  - Criar um cliente HTTP (Axios/fetch wrapper)
-  - Configurar interceptores para autenticação
-  - Definir tipos para as respostas da API
-
 ## 🧭 Navegação e Layout
 
-- [ ] **Criar o componente Sidebar**
-  - Implementar navegação
-  - Adicionar itens de menu dinâmicos
-  - Configurar estado recolhível
+- [X] **Criar o componente Sidebar**
+  - [X] Implementar navegação
+  - [X] Adicionar itens de menu dinâmicos
+  - [X] Configurar estado recolhível
 
-- [ ] **Criar o Layout principal**
-  - Header com usuário e notificações
-  - Container principal com rolagem
-  - Footer (se necessário)
+- [X] **Criar o Layout principal**
+  - [X] Header com botão para recolher/expandir sidebar
+  - [X] Container principal com rolagem
 
 ## 🎨 Tema e Estilização
 
-- [ ] **Configurar tema escuro/claro**
-  - Usar `next-themes` para gerenciamento de tema
-  - Criar um provedor de tema personalizado
-  - Adicionar botão de alternância de tema
+- [X] **Configurar tema escuro/claro**
+  - [X] Usar `next-themes` para gerenciamento de tema
+  - [X] Criar um provedor de tema personalizado
+  - [X] Adicionar botão de alternância de tema
 
 - [ ] **Estilização consistente**
   - Definir variáveis CSS para cores e espaçamentos
@@ -210,12 +183,6 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
   - Scripts disponíveis
   - Estrutura do projeto
 
-## 🔄 CI/CD (Opcional)
-
-- [ ] Configurar GitHub Actions
-  - Linting e testes automatizados
-  - Deploy automático em produção/staging
-  - Verificação de tipos
 
 ## 📅 Próximos Passos
 
