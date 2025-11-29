@@ -102,22 +102,6 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
   - Definir as rotas principais
   - Rotas protegidas não são necessárias
 
-- [ ] **Criar a estrutura de pastas**
-  ```
-  src/
-  ├── components/    # Componentes reutilizáveis
-  │   ├── ui/       # Componentes do shadcn/ui
-  │   └── layout/   # Componentes de layout
-  ├── pages/        # Páginas da aplicação
-  ├── hooks/        # Custom hooks
-  ├── lib/          # Utilitários e configurações
-  │   ├── api/      # Configuração de API
-  │   └── utils/    # Funções utilitárias
-  ├── data/         # Dados estáticos
-  ├── styles/       # Estilos globais
-  └── types/        # Tipos TypeScript
-  ```
-
 ## 🔄 Gerenciamento de Estado
 
 - [X] **Configurar o React Query**
@@ -143,10 +127,10 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
   - [X] Criar um provedor de tema personalizado
   - [X] Adicionar botão de alternância de tema
 
-- [ ] **Estilização consistente**
-  - Definir variáveis CSS para cores e espaçamentos
-  - Criar classes utilitárias personalizadas
-  - Implementar breakpoints responsivos
+- [X] **Estilização consistente**
+  - [X] Definir variáveis CSS para cores e espaçamentos
+  - [X] Criar classes utilitárias personalizadas
+  - [X] Implementar breakpoints responsivos
 
 ## 🧪 Testes
 

@@ -13,7 +13,36 @@ module.exports = {
         "2xl": "1400px",
       },
     },
+    screens: {
+      'sm': '640px',
+      'md': '768px',
+      'lg': '1024px',
+      'xl': '1280px',
+      '2xl': '1536px',
+    },
     extend: {
+      spacing: {
+        'xs': '0.5rem',    // 8px
+        'sm': '1rem',      // 16px
+        'md': '1.5rem',    // 24px
+        'lg': '2rem',      // 32px
+        'xl': '3rem',      // 48px
+        '2xl': '4rem',     // 64px
+        '3xl': '6rem',     // 96px
+      },
+      borderRadius: {
+        'none': '0',
+        'sm': '0.25rem',   // 4px
+        'DEFAULT': '0.375rem', // 6px
+        'md': '0.5rem',    // 8px
+        'lg': '0.75rem',   // 12px
+        'xl': '1rem',      // 16px
+        '2xl': '1.5rem',   // 24px
+        'full': '9999px',
+        'lg-override': "var(--radius)",
+        'md-override': "calc(var(--radius) - 2px)",
+        'sm-override': "calc(var(--radius) - 4px)",
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -48,11 +77,6 @@ module.exports = {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-      },
-      borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
       },
       keyframes: {
         "accordion-down": {
