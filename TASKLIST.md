@@ -150,10 +150,14 @@ Este guia detalha os passos necessários para configurar um projeto React com Ty
   - [X] Criar arquivos `.env` para diferentes ambientes
   - [X] Configurar variáveis de API e configurações
 
-- [ ] **Scripts de build**
-  - Configurar build de produção
-  - Otimizações de bundle
-  - Geração de sitemap (se necessário)
+- [X] **Scripts de build**
+  - [X] Configuração avançada do Vite para produção
+  - [X] Otimizações de bundle com code-splitting
+  - [X] Geração de sitemap automática
+  - [X] Compactação Gzip e Brotli
+  - [X] Configuração de PWA (Progressive Web App)
+  - [X] Suporte a navegadores antigos com @vitejs/plugin-legacy
+  - [X] Scripts adicionais para análise de bundle
 
 ## 📝 Documentação
 
