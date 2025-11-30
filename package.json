@@ -13,12 +13,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -p tsconfig.build.json && vite build",
+    "type-check": "tsc --noEmit",
+    "build": "vite build",
     "build:analyze": "cross-env ANALYZE=true vite build",
     "preview": "vite preview",
     "lint": "eslint . --ext .ts,.tsx",
     "lint:fix": "eslint . --ext .ts,.tsx --fix",
-    "type-check": "tsc --noEmit",
     "test": "vitest",
     "test:watch": "vitest watch"
   },

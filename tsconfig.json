@@ -9,6 +9,10 @@
     "paths": {
       "@/*": ["./src/*"]
     },
+    "typeRoots": [
+      "./node_modules/@types",
+      "./src/types"
+    ],
     "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true,
@@ -27,7 +31,8 @@
     "src",
     "src/**/*.test.ts",
     "src/**/*.test.tsx",
-    "src/**/*.d.ts"
+    "src/**/*.d.ts",
+    "src/types/index.d.ts"
   ],
   "exclude": ["dist", "node_modules"]
 }
