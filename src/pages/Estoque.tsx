@@ -196,7 +196,7 @@ const Estoque = () => {
             </div>
 
             <Button onClick={handleMovimentacao} className="w-full">
-              Registrar Movimentação
+              Registrar
             </Button>
           </CardContent>
         </Card>
