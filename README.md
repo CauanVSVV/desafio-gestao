@@ -1,10 +1,18 @@
 # Desafio Gestão
 
-Aplicação web moderna para gestão de tarefas e projetos, construída com React, TypeScript, e Vite.
+Aplicação web moderna para gestão financeira com foco em cálculos de comissão e juros, construída com React, TypeScript, e Vite.
 
-## 🚀 Tecnologias
+## 🚀 Recursos Principais
 
-- ⚡️ [React 19](https://react.dev/)
+- **Cálculo de Comissão**: Sistema de comissão baseado em faixas de valores
+- **Cálculo de Juros**: Calculadora de juros diários com base em datas de vencimento
+- **Interface Moderna**: Design responsivo com suporte a temas claro/escuro
+- **Tipagem Forte**: Desenvolvido com TypeScript para melhor manutenção
+- **Testes Unitários**: Cobertura de testes para as funcionalidades principais
+
+## 🛠 Tecnologias
+
+- ⚛️ [React 19](https://react.dev/)
 - 🎨 [Tailwind CSS](https://tailwindcss.com/) com suporte a temas
 - 🛠 [TypeScript](https://www.typescriptlang.org/)
 - ⚡️ [Vite](https://vitejs.dev/) para build e desenvolvimento
@@ -13,90 +21,77 @@ Aplicação web moderna para gestão de tarefas e projetos, construída com Reac
 - 🎯 [Zod](https://zod.dev/) para validação de esquemas
 - 🎨 [shadcn/ui](https://ui.shadcn.com/) para componentes UI acessíveis
 
-## 📦 Pré-requisitos
-
-- Node.js >= 16.0.0
-- pnpm (recomendado) ou npm/yarn
-
-## 🛠 Instalação
+## 🚀 Começando
 
 1. **Clonar o repositório**
-   ```bash
-   git clone https://github.com/seu-usuario/desafio-gestao.git
+   \`\`\`bash
+   git clone https://github.com/CauanVSVV/desafio-gestao.git
    cd desafio-gestao
-   ```
+   \`\`\`
 
 2. **Instalar dependências**
-   ```bash
+   \`\`\`bash
    pnpm install
-   # ou
-   npm install
-   # ou
-   yarn install
-   ```
+   \`\`\`
 
-3. **Configurar variáveis de ambiente**
-   ```bash
-   cp .env.example .env.local
-   ```
-   Edite o arquivo `.env.local` com suas configurações.
-
-4. **Iniciar o servidor de desenvolvimento**
-   ```bash
+3. **Iniciar o servidor de desenvolvimento**
+   \`\`\`bash
    pnpm dev
-   # ou
-   npm run dev
-   # ou
-   yarn dev
-   ```
+   \`\`\`
 
    O aplicativo estará disponível em [http://localhost:5173](http://localhost:5173)
 
-## 🏗 Scripts disponíveis
+## 🧪 Executando Testes
 
-- `dev` - Inicia o servidor de desenvolvimento
-- `build` - Compila a aplicação para produção
-- `preview` - Previsualiza a build de produção localmente
-- `lint` - Executa o linter
-- `lint:fix` - Corrige problemas identificados pelo linter
-- `type-check` - Verifica tipos TypeScript
-- `test` - Executa os testes
-- `test:watch` - Executa os testes em modo watch
+\`\`\`bash
+# Executar todos os testes
+pnpm test
+
+# Executar testes em modo watch
+pnpm test:watch
+
+# Gerar relatório de cobertura
+pnpm test:coverage
+\`\`\`
+
+## 📦 Scripts Disponíveis
+
+- \`dev\` - Inicia o servidor de desenvolvimento
+- \`build\` - Compila a aplicação para produção
+- \`preview\` - Previsualiza a build de produção localmente
+- \`lint\` - Executa o linter
+- \`lint:fix\` - Corrige problemas identificados pelo linter
+- \`type-check\` - Verifica tipos TypeScript
+- \`test\` - Executa os testes
+- \`test:watch\` - Executa os testes em modo watch
+- \`test:coverage\` - Gera relatório de cobertura de testes
 
 ## 🏗 Estrutura do Projeto
 
-```
+\`\`\`
 src/
 ├── components/     # Componentes reutilizáveis
+│   └── ui/        # Componentes UI do shadcn
 ├── pages/         # Páginas da aplicação
+│   ├── Comissao.tsx
+│   ├── Estoque.tsx
+│   ├── Juros.tsx
+│   └── NotFound.tsx
 ├── hooks/         # Custom hooks
 ├── lib/           # Utilitários e configurações
-├── styles/        # Estilos globais
-└── data/          # Dados estáticos e mocks
-```
+│   └── utils.ts
+├── data/          # Dados estáticos e mocks
+│   └── mockData.ts
+└── styles/        # Estilos globais
+\`\`\`
 
-## 🛠 Desenvolvimento
+## 📝 Padrões de Código
 
-### Convenções de Código
-
-- **Componentes**: Use PascalCase (ex: `UserProfile.tsx`)
-- **Hooks**: Prefixe com `use` (ex: `useAuth.ts`)
-- **Tipos**: Use `PascalCase` para tipos e interfaces
+- **Componentes**: Use PascalCase (ex: \`UserProfile.tsx\`)
+- **Hooks**: Prefixe com \`use\` (ex: \`useAuth.ts\`)
+- **Tipos**: Use \`PascalCase\` para tipos e interfaces
 - **Estilos**: Use Tailwind CSS com classes utilitárias
 
-### Padrões de Commit
-
-Utilizamos [Conventional Commits](https://www.conventionalcommits.org/):
-
-- `feat`: Nova funcionalidade
-- `fix`: Correção de bug
-- `docs`: Atualizações na documentação
-- `style`: Formatação, ponto e vírgula, etc.
-- `refactor`: Refatoração de código
-- `test`: Adição ou modificação de testes
-- `chore`: Atualizações de build, configurações, etc.
-
-### Variáveis de Ambiente
 
 Crie um arquivo `.env.local` baseado no `.env.example` com as seguintes variáveis:
 
@@ -113,10 +108,7 @@ VITE_API_URL=http://localhost:3000/api
 4. Faça push para a branch (`git push origin feature/AmazingFeature`)
 5. Abra um Pull Request
 
-## 📄 Licença
-
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ---
 
-Feito com ❤️ por [Seu Nome] - [@seu-usuario](https://github.com/seu-usuario)
+Feito com ❤️ por [Cauan Valadares] - [@CauanVSVV](https://github.com/CauanVSVV)

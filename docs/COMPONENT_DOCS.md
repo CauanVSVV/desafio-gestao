@@ -1,103 +1,110 @@
 # Documentação de Componentes
 
-Este documento fornece diretrizes para documentar componentes React usando JSDoc.
+## Componentes Principais
 
-## Estrutura Básica de um Componente
+### 1. Comissao
+**Arquivo:** \`src/pages/Comissao.tsx\`  
+**Descrição:** Exibe o cálculo de comissão por vendedor.
 
-```tsx
-/**
- * Nome do Componente
- * 
- * @component
- * @example
- * ```tsx
- * <Componente 
- *   prop1="valor1"
- *   prop2={42}
- *   onClick={handleClick}
- * />
- * ```
- * 
- * @param {Object} props - As propriedades do componente
- * @param {string} props.prop1 - Descrição da prop1
- * @param {number} props.prop2 - Descrição da prop2
- * @param {Function} props.onClick - Função chamada quando o evento ocorre
- * @returns {JSX.Element} O componente renderizado
- */
-const MeuComponente = ({ prop1, prop2, onClick }) => {
-  // Implementação do componente
+**Props:**
+- Não recebe props
+
+**Exemplo de Uso:**
+\`\`\`tsx
+<Comissao />
+\`\`\`
+
+### 2. Juros
+**Arquivo:** \`src/pages/Juros.tsx\`  
+**Descrição:** Calculadora de juros diários.
+
+**Props:**
+- Não recebe props
+
+**Exemplo de Uso:**
+\`\`\`tsx
+<Juros />
+\`\`\`
+
+## Hooks Personalizados
+
+### useComissao
+**Arquivo:** \`src/hooks/useComissao.ts\`  
+**Descrição:** Lógica de cálculo de comissão.
+
+**Retorno:**
+- \`calcularComissao(valor: number): number\` - Calcula o valor da comissão
+
+### useJuros
+**Arquivo:** \`src/hooks/useJuros.ts\`  
+**Descrição:** Lógica de cálculo de juros.
+
+**Retorno:**
+- \`calcularJuros(valor: number, diasAtraso: number): number\` - Calcula juros
+
+## Utilitários
+
+### formatadores.ts
+**Arquivo:** \`src/lib/formatadores.ts\`  
+**Funções:**
+- \`formatarMoeda(valor: number): string\` - Formata número para moeda BRL
+- \`formatarData(data: Date): string\` - Formata data para formato legível
+
+## Estrutura de Dados
+
+### Venda
+\`\`\`typescript
+interface Venda {
+  vendedor: string;
+  valor: number;
+  data: Date;
 }
+\`\`\`
 
-export default MeuComponente;
-```
-
-## Diretrizes para Documentação
-
-### 1. Tipos de Propriedades
-
-Use TypeScript para definir os tipos das props. Para props complexas, crie interfaces separadas.
-
-```tsx
-interface UserProfileProps {
-  /** Nome completo do usuário */
-  name: string;
-  
-  /** Idade do usuário */
-  age: number;
-  
-  /** Se o usuário está ativo */
-  isActive?: boolean;
-  
-  /** Função chamada quando o perfil é clicado */
-  onClick?: () => void;
-  
-  /** Estilos personalizados */
-  style?: React.CSSProperties;
+### ResultadoComissao
+\`\`\`typescript
+interface ResultadoComissao {
+  vendedor: string;
+  totalVendido: number;
+  comissaoTotal: number;
+  taxaMedia: number;
 }
+\`\`\`
 
-/**
- * Exibe o perfil de um usuário
- * @component
- */
-const UserProfile: React.FC<UserProfileProps> = ({ 
-  name, 
-  age, 
-  isActive = false,
-  onClick,
-  style 
-}) => {
-  // Implementação
-};
-```
+## Padrões de Desenvolvimento
 
-### 2. Componentes com Hooks
+### Convenções de Nomenclatura
+- Componentes: PascalCase (\`MeuComponente.tsx\`)
+- Hooks: useNomeDoHook (\`useComissao.ts\`)
+- Utilitários: camelCase (\`formatadores.ts\`)
 
-```tsx
-/**
- * Hook personalizado para buscar dados do usuário
- * 
- * @param {string} userId - ID do usuário
- * @returns {Object} Dados e estado do usuário
- * @property {User | null} user - Dados do usuário
- * @property {boolean} isLoading - Se está carregando
- * @property {Error | null} error - Erro, se houver
- */
-const useUser = (userId: string) => {
-  const [user, setUser] = useState<User | null>(null);
-  const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState<Error | null>(null);
+### Estilização
+- Use classes do Tailwind CSS
+- Para estilos complexos, use \`@apply\` no arquivo CSS global
+- Mantenha a consistência com o design system existente
 
-  // Implementação do hook
-  
-  return { user, isLoading, error };
-};
-```
+## Testes
 
-### 3. Componentes de Contexto
+### Estrutura de Pastas
+\`\`\`
+src/
+  test/
+    components/    # Testes de componentes
+    utils/         # Testes de utilitários
+    __mocks__/     # Mocks para testes
+\`\`\`
 
-```tsx
-interface AuthContextType {
-  /** Usuário autenticado */
+### Executando Testes
+\`\`\`bash
+# Executar todos os testes
+pnpm test
+
+# Executar testes específicos
+pnpm test NomeDoTeste
+
+# Gerar relatório de cobertura
+pnpm test:coverage
+\`\`\`
   user: User | null;
   
   /** Função de login */
