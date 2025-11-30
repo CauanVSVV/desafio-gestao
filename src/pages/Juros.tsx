@@ -11,17 +11,12 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Calendar } from "lucide-react";
 import { toast } from "sonner";
-
-interface Resultado {
-  diasAtraso: number;
-  valorJuros: number;
-  valorFinal: number;
-}
+import { ResultadoJuros } from "@/types/juros";
 
 const Juros = () => {
   const [valorInput, setValorInput] = useState<string>("");
   const [dataVencimento, setDataVencimento] = useState<string>("");
-  const [resultado, setResultado] = useState<Resultado | null>(null);
+  const [resultado, setResultado] = useState<ResultadoJuros | null>(null);
   const [valorOriginal, setValorOriginal] = useState<number>(0);
 
   const formatCurrencyDisplay = (value: string): string => {

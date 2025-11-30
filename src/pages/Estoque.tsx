@@ -13,21 +13,7 @@ import {
 } from "@/components/ui/select";
 import { toast } from "sonner";
 import { Package, ArrowUp, ArrowDown } from "lucide-react";
-
-interface Produto {
-  codigoProduto: number;
-  descricaoProduto: string;
-  estoque: number;
-}
-
-interface Movimentacao {
-  id: string;
-  codigoProduto: number;
-  descricao: string;
-  quantidade: number;
-  tipo: "entrada" | "saida";
-  data: string;
-}
+import { Produto, Movimentacao, TipoMovimentacao } from "@/types/estoque";
 
 const Estoque = () => {
   const [produtos, setProdutos] = useState<Produto[]>(estoqueMock.estoque);

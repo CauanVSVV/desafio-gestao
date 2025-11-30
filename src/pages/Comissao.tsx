@@ -9,13 +9,9 @@ import {
 } from "@/components/ui/table";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
-interface VendedorComissao {
-  vendedor: string;
-  totalVendido: number;
-  comissaoTotal: number;
-}
+import { VendedorComissao, CalcularComissaoFn } from "@/types/comissao";
 
-const calcularComissao = (valor: number): number => {
+const calcularComissao: CalcularComissaoFn = (valor) => {
   if (valor < 100) return 0;
   if (valor >= 100 && valor < 500) return valor * 0.01;
   return valor * 0.05;
