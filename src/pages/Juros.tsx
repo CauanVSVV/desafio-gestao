@@ -81,7 +81,21 @@ const Juros = () => {
     }
 
     const valor = parseCurrencyInput(valorInput);
-    setValorOriginal(valor); // Atualiza o valor original apenas quando calcular
+    
+    // Verifica se o valor é zero
+    if (valor === 0) {
+      toast.error("O valor original não pode ser zero!", {
+        style: {
+          background: "hsl(0, 84.2%, 60.2%)",
+          color: "white",
+          border: "none",
+        },
+      });
+      setResultado(null);
+      return;
+    }
+
+    setValorOriginal(valor);
     const vencimento = new Date(dataVencimento);
     const hoje = new Date();
 

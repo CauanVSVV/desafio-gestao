@@ -180,8 +180,22 @@ const Estoque = () => {
                 id="quantidade"
                 type="number"
                 placeholder="0"
+                min="1"
+                step="1"
                 value={quantidade}
-                onChange={(e) => setQuantidade(e.target.value)}
+                onChange={(e) => {
+                  const value = e.target.value;
+                  // Only allow numbers and empty string
+                  if (value === '' || /^\d+$/.test(value)) {
+                    setQuantidade(value);
+                  }
+                }}
+                onKeyPress={(e) => {
+                  // Prevent typing non-numeric characters
+                  if (!/[0-9]/.test(e.key)) {
+                    e.preventDefault();
+                  }
+                }}
               />
             </div>
 
