@@ -98,9 +98,10 @@ const Juros = () => {
     vencimento.setHours(0, 0, 0, 0);
     hoje.setHours(0, 0, 0, 0);
 
-    const diffTime = hoje.getTime() - vencimento.getTime();
-    const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
-
+    let diffTime = hoje.getTime() - vencimento.getTime();
+    let diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+    
+    // Se for o mesmo dia ou data futura, não há atraso
     if (diffDays <= 0) {
       setResultado({
         diasAtraso: 0,
@@ -118,11 +119,13 @@ const Juros = () => {
     }
 
     const taxaJurosDiaria = 0.025; // 2,5% ao dia
-    const valorJuros = valor * taxaJurosDiaria * diffDays;
+    // Subtrai 1 dia se houver atraso, já que o dia do vencimento não conta
+    const diasAtraso = diffDays > 0 ? diffDays - 1 : 0;
+    const valorJuros = valor * taxaJurosDiaria * diasAtraso;
     const valorFinal = valor + valorJuros;
 
     setResultado({
-      diasAtraso: diffDays,
+diasAtraso: diasAtraso,
       valorJuros,
       valorFinal,
     });
